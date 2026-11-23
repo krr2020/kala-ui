@@ -1,5 +1,12 @@
 # @kala-ui/react-app
 
+## 0.1.0-beta.19
+
+### Patch Changes
+
+- Updated dependencies [39e8d74]
+  - @kala-ui/react@1.0.0-beta.18
+
 ## 0.1.0-beta.18
 
 ### Patch Changes
