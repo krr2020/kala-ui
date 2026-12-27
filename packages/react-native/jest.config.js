@@ -9,6 +9,8 @@ module.exports = {
   rootDir: '.',
   setupFiles: ['./jest.setup.ts'],
   testMatch: ['<rootDir>/src/**/*.test.tsx'],
+  // Each suite's first test absorbs the reanimated/gesture cold start, which can exceed the 5 s default under load.
+  testTimeout: 15000,
   // jest-expo's customExportConditions resolve lucide to its ESM .mjs build,
   // which jest's CJS runtime cannot load — pin the require/CJS build instead.
   moduleNameMapper: {

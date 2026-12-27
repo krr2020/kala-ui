@@ -820,9 +820,11 @@ describe("component markers", () => {
 			);
 			expect(screen.getByTestId("k-avatar-image")).toBeTruthy();
 			const image = screen.getByTestId("k-avatar-image");
-			(image.props as { onError?: (e: unknown) => void }).onError?.(
-				new Error("load failed"),
-			);
+			await act(async () => {
+				(image.props as { onError?: (e: unknown) => void }).onError?.(
+					new Error("load failed"),
+				);
+			});
 			// state flip happens on the next render tick
 			await screen.findByTestId("k-avatar-fallback");
 		});
@@ -3092,7 +3094,7 @@ describe("component markers", () => {
 				const screen = await render(<Spinner size="sm" />);
 				await screen.rerender(<Spinner size="lg" />);
 				expect(stops.length).toBe(1);
-				act(() => {
+				await act(async () => {
 					screen.unmount();
 				});
 				expect(stops[0]).toHaveBeenCalled();

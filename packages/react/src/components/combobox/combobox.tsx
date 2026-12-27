@@ -3,7 +3,6 @@
 import { useDisclosure, useUncontrolled } from "@kala-ui/react-hooks";
 import * as PopoverPrimitive from "@radix-ui/react-popover";
 import { Check, ChevronsUpDown, X } from "../icons";
-import type { IconComponent } from "../icons";
 import * as React from "react";
 import { popoverStyles } from "../../config/popover";
 import { applySlot, mergeStyle } from "../../lib/slot-styles";

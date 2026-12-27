@@ -24,8 +24,7 @@
     "compaction": {
       "autoEnabled": false,
       "thresholdPercent": 80,
-      "keepRecentTokens": 20000,
-      "readEarlyEnabled": false
+      "keepRecentTokens": 20000
     },
     "chatSpendLimitUsd": 50,
     "chatMaxTurns": 0,

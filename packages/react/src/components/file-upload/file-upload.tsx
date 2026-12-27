@@ -8,7 +8,6 @@ import { Button } from "../button";
 import {
 	CloudUpload,
 	File as FileGlyph,
-	type IconComponent,
 	X,
 } from "../icons";
 import { useSlotStyles } from "../kala-provider";

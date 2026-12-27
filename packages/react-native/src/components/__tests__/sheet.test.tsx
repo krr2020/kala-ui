@@ -326,9 +326,11 @@ describe("Sheet", () => {
 			expect(events).toContain("keyboardDidHide");
 			// the registered show callback must accept the RN event shape
 			const show = spy.mock.calls.find((c) => c[0] === "keyboardDidShow")?.[1];
-			expect(() =>
-				show?.({ endCoordinates: { height: 264 } } as never),
-			).not.toThrow();
+			await act(async () => {
+				expect(() =>
+					show?.({ endCoordinates: { height: 264 } } as never),
+				).not.toThrow();
+			});
 			screen.unmount();
 		} finally {
 			spy.mockRestore();

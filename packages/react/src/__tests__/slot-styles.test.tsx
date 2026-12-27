@@ -730,7 +730,7 @@ describe("SelectTrigger config composition", () => {
 			</Select>,
 		);
 		expect(screen.getByRole("combobox").className).toBe(
-			"cursor-pointer bg-card text-foreground data-placeholder:text-muted-foreground aria-invalid:kala-ring-destructive/20 aria-invalid:border-destructive hover:bg-accent hover:text-accent-foreground flex w-full items-center justify-between gap-2 rounded-[var(--kala-radius-input,var(--kala-radius-control))] border whitespace-nowrap shadow-xs transition-[color,box-shadow] outline-none disabled:cursor-not-allowed disabled:opacity-50 kala-surface-input kala-focus-ring *:data-[slot=select-value]:line-clamp-1 *:data-[slot=select-value]:flex *:data-[slot=select-value]:items-center *:data-[slot=select-value]:gap-2 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 h-[var(--kala-control-h)] px-3 py-2 text-sm",
+			"cursor-pointer bg-card text-foreground data-placeholder:text-muted-foreground aria-invalid:kala-ring-destructive/20 aria-invalid:border-destructive hover:bg-accent hover:text-accent-foreground flex w-full items-center justify-between gap-2 rounded-[var(--kala-radius-input,var(--kala-radius-control))] border whitespace-nowrap shadow-xs transition-[color,box-shadow] outline-none disabled:cursor-not-allowed disabled:opacity-50 kala-surface-input kala-focus-ring *:data-[slot=select-value]:truncate [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 h-[var(--kala-control-h)] px-3 py-2 text-sm",
 		);
 		rerender(
 			<Select defaultValue="a">
@@ -1818,7 +1818,7 @@ const styleTableEntries = [
 		part: "selectTrigger.root",
 		tsx: "../components/select/select.tsx",
 		config: "../config/select.ts",
-		base: "cursor-pointer bg-card text-foreground data-placeholder:text-muted-foreground aria-invalid:kala-ring-destructive/20 aria-invalid:border-destructive hover:bg-accent hover:text-accent-foreground flex w-full items-center justify-between gap-2 rounded-[var(--kala-radius-input,var(--kala-radius-control))] border whitespace-nowrap shadow-xs transition-[color,box-shadow] outline-none disabled:cursor-not-allowed disabled:opacity-50 kala-surface-input kala-focus-ring *:data-[slot=select-value]:line-clamp-1 *:data-[slot=select-value]:flex *:data-[slot=select-value]:items-center *:data-[slot=select-value]:gap-2 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
+		base: "cursor-pointer bg-card text-foreground data-placeholder:text-muted-foreground aria-invalid:kala-ring-destructive/20 aria-invalid:border-destructive hover:bg-accent hover:text-accent-foreground flex w-full items-center justify-between gap-2 rounded-[var(--kala-radius-input,var(--kala-radius-control))] border whitespace-nowrap shadow-xs transition-[color,box-shadow] outline-none disabled:cursor-not-allowed disabled:opacity-50 kala-surface-input kala-focus-ring *:data-[slot=select-value]:truncate [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
 	},
 	{
 		part: "selectTrigger.sizeMd",

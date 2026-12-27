@@ -7,7 +7,6 @@ import {
 	CheckCircle2,
 	Info,
 	X,
-	type IconComponent,
 } from "../icons";
 
 import * as React from "react";
@@ -119,7 +118,7 @@ function Alert({
 		// Check for Lucide icons or other icon components
 		const componentType = type as { displayName?: string; name?: string };
 		const name = componentType.displayName || componentType.name || "";
-		const props = child.props as { className?: string };
+		const _props = child.props as { className?: string };
 
 		return (
 			name.includes("Icon") ||

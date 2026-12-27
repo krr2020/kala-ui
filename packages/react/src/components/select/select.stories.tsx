@@ -173,6 +173,24 @@ export const Timezones: Story = {
 		</Select>
 	),
 };
+
+export const LongLabel: Story = {
+	render: () => (
+		<Select defaultValue="minimax-flash">
+			<SelectTrigger className="w-[180px]">
+				<SelectValue placeholder="Pick a model" />
+			</SelectTrigger>
+			<SelectContent>
+				<SelectItem value="minimax-flash">
+					MiniMax-M3.1-Flash (sharellm-conv/minimax-m3.1-flash) · thinking
+				</SelectItem>
+				<SelectItem value="auto">
+					Automatic (fast model when the editor model cannot chat)
+				</SelectItem>
+			</SelectContent>
+		</Select>
+	),
+};
 export const LoadingSkeleton: Story = {
 	render: () => (
 		<div className="w-full max-w-xs space-y-2">

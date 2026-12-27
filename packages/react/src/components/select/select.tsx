@@ -49,6 +49,7 @@ function SelectValue({
 		<SelectPrimitive.Value
 			data-kala-component="select-value"
 			ref={ref}
+			data-slot="select-value"
 			{...props}
 		/>
 	);

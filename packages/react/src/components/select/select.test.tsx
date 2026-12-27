@@ -91,6 +91,26 @@ describe("Select", () => {
 		expect(screen.getByText("Option 2")).toBeInTheDocument();
 	});
 
+	it("should mark the value with its slot so the trigger clamp applies", () => {
+		render(
+			<Select defaultValue="option2">
+				<SelectTrigger>
+					<SelectValue />
+				</SelectTrigger>
+				<SelectContent>
+					<SelectItem value="option2">Option 2</SelectItem>
+				</SelectContent>
+			</Select>,
+		);
+		expect(screen.getByText("Option 2")).toHaveAttribute(
+			"data-slot",
+			"select-value",
+		);
+		expect(screen.getByRole("combobox")).toHaveClass(
+			"*:data-[slot=select-value]:truncate",
+		);
+	});
+
 	it("should apply custom className", () => {
 		const { container } = render(
 			<Select>

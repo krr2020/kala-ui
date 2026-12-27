@@ -1,4 +1,4 @@
-import type * as React from "react";
+
 import type { KalaIconProps } from "./icons.types";
 
 /** Kala's built-in, dependency-free glyph set — 24×24 stroke geometry aligned with the lucide paths these replace; glyphs inherit `currentColor`, size via `size` or CSS, and serve as defaults for component `*Icon` slots. */
